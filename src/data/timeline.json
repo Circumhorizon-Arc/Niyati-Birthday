@@ -1,0 +1,66 @@
+[
+    {
+        "year": "2005",
+        "title": "Welcome to the World",
+        "description": "The day our lives changed forever. You arrived with the brightest eyes.",
+        "titleSibling": "The Invasion Begins",
+        "descriptionSibling": "The day my peace and quiet ended forever. You arrived and immediately started crying.",
+        "image": "/images/baby.jpg"
+    },
+    {
+        "year": "2008",
+        "title": "First Day of School",
+        "description": "You were so brave, marching in with your oversized backpack.",
+        "titleSibling": "Freedom (For Us)",
+        "descriptionSibling": "You cried like it was a breakup. We celebrated 6 hours of silence.",
+        "image": "/images/school.jpg"
+    },
+    {
+        "year": "2012",
+        "title": "The Goa Trip",
+        "description": "Building sandcastles and chasing waves. Our favorite family vacation.",
+        "titleSibling": "Sand Everywhere",
+        "descriptionSibling": "You ate sand. We have photos. It was not 'aesthetic'.",
+        "image": "/images/goa.jpg"
+    },
+    {
+        "year": "2015",
+        "title": "Dance Competition",
+        "description": "You practiced for months and won first prize! We were so proud.",
+        "titleSibling": "The 'Talent' Show",
+        "descriptionSibling": "You won, but let's be honest, the other kids just forgot their steps.",
+        "image": "/images/dance.jpg"
+    },
+    {
+        "year": "2018",
+        "title": "Teenager!",
+        "description": "Officially 13. The start of new adventures and high school drama.",
+        "titleSibling": "The Dark Ages",
+        "descriptionSibling": "Officially 13. The start of your 'emo phase' and slamming doors.",
+        "image": "/images/teen.jpg"
+    },
+    {
+        "year": "2021",
+        "title": "Sweet 16",
+        "description": "A quiet celebration at home, but full of love and cake.",
+        "titleSibling": "Sour 16",
+        "descriptionSibling": "You complained about the cake flavor for 3 days.",
+        "image": "/images/16.jpg"
+    },
+    {
+        "year": "2023",
+        "title": "Graduation",
+        "description": "Top of the class. Your hard work always pays off.",
+        "titleSibling": "Finally Done",
+        "descriptionSibling": "Top of the class? Nerd. (Just kidding, good job I guess).",
+        "image": "/images/grad.jpg"
+    },
+    {
+        "year": "2025",
+        "title": "Hello 20s",
+        "description": "Stepping into a new decade with grace and confidence.",
+        "titleSibling": "Quarter-Life Crisis",
+        "descriptionSibling": "Stepping into a new decade... and realizing you have to pay taxes soon.",
+        "image": "/images/20.jpg"
+    }
+]

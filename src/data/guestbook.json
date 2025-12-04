@@ -1,0 +1,90 @@
+{
+    "normal": [
+        {
+            "id": "1",
+            "name": "Mom",
+            "message": "Happy Birthday my darling! You bring so much joy to our lives. Love you to the moon and back.",
+            "date": "2025-12-01"
+        },
+        {
+            "id": "2",
+            "name": "Dad",
+            "message": "Proud of the woman you are becoming. Keep shining, beta.",
+            "date": "2025-12-01"
+        },
+        {
+            "id": "3",
+            "name": "Amit",
+            "message": "Happy 20th! Can't believe we're this old. Let's party soon!",
+            "date": "2025-12-02"
+        },
+        {
+            "id": "4",
+            "name": "Tanya",
+            "message": "To my favorite cousin and best friend. Have the best day ever!",
+            "date": "2025-12-02"
+        },
+        {
+            "id": "5",
+            "name": "Rohan",
+            "message": "Happy Birthday Niyati! Wishing you success and happiness.",
+            "date": "2025-12-03"
+        },
+        {
+            "id": "6",
+            "name": "Priya",
+            "message": "Welcome to the 20s club! It's going to be amazing.",
+            "date": "2025-12-03"
+        }
+    ],
+    "sibling": [
+        {
+            "id": "s1",
+            "name": "Anonymous",
+            "message": "I saw you trip over nothing yesterday. Happy Birthday, clumsy.",
+            "date": "2025-12-01"
+        },
+        {
+            "id": "s2",
+            "name": "Secret Admirer (Not)",
+            "message": "You're 20 now. Time to stop acting like you're 5.",
+            "date": "2025-12-02"
+        },
+        {
+            "id": "s3",
+            "name": "Your Conscience",
+            "message": "Remember when you blamed me for eating your chocolate? We both know the truth.",
+            "date": "2025-12-03"
+        },
+        {
+            "id": "s4",
+            "name": "Reality Check",
+            "message": "20 years and you still can't wake up on time. Impressive consistency.",
+            "date": "2025-12-03"
+        },
+        {
+            "id": "s5",
+            "name": "The Mirror",
+            "message": "I've seen you dance when you think no one's watching. You're welcome for keeping that secret.",
+            "date": "2025-12-04"
+        },
+        {
+            "id": "s6",
+            "name": "Your Phone",
+            "message": "I know how many times you hit snooze this morning. Pathetic.",
+            "date": "2025-12-04"
+        },
+        {
+            "id": "s7",
+            "name": "Netflix",
+            "message": "Yes, you're still watching. We're all judging your choices.",
+            "date": "2025-12-05"
+        },
+        {
+            "id": "s8",
+            "name": "Your Pillow",
+            "message": "Happy Birthday! Thanks for the daily drool sessions. Really appreciate it.",
+            "date": "2025-12-05"
+        }
+    ]
+}

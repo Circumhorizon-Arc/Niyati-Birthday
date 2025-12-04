@@ -1,26 +1,54 @@
+html {
+  scroll-behavior: smooth;
+}
+
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
+  --background: #FFFDF5;
   --foreground: #171717;
+
+  /* Custom Palette */
+  --color-primary: #FFD1DC;
+  --color-secondary: #E0F2F1;
+  --color-accent: #FFD700;
+
+  /* Rivalry Palette - Graceful Chaos */
+  --color-rivalry-peach: #FF8E72;
+  --color-rivalry-mint: #63E2C6;
+  --color-rivalry-lilac: #C084FC;
+  --color-rivalry-lemon: #FFE858;
+  --color-rivalry-navy: #1A2B55;
+  --color-rivalry-light: #FFF9F5;
+
+  --font-serif: var(--font-serif);
+  --font-sans: var(--font-sans);
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+
+  --color-primary: var(--color-primary);
+  --color-secondary: var(--color-secondary);
+  --color-accent: var(--color-accent);
+
+  --font-serif: var(--font-serif);
+  --font-sans: var(--font-sans);
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
     --background: #0a0a0a;
     --foreground: #ededed;
+    /* Adjust for dark mode if needed, or keep soft palette */
+    --color-primary: #D4A5B0;
+    --color-secondary: #B2DFDB;
   }
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans);
 }

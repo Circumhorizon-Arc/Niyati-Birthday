@@ -1,0 +1,58 @@
+[
+    {
+        "src": "/images/Summer 2024.png",
+        "srcSibling": "/images/Sweating profusely.png",
+        "caption": "Summer 2024",
+        "captionSibling": "Sweating profusely 2024",
+        "type": "image"
+    },
+    {
+        "src": "/images/With Mom & Dad.png",
+        "srcSibling": "/images/The Golden Child (and you).png",
+        "caption": "With Mom & Dad",
+        "captionSibling": "The Golden Child (and you)",
+        "type": "image"
+    },
+    {
+        "src": "/images/Crazy hair day.png",
+        "srcSibling": "/images/Every day is a crazy hair day for you.png",
+        "caption": "Crazy hair day",
+        "captionSibling": "Every day is crazy hair day for you",
+        "type": "image"
+    },
+    {
+        "src": "/images/Best Friends Forever.png",
+        "srcSibling": "/images/They are paid actors.png",
+        "caption": "Best friends forever",
+        "captionSibling": "They are paid actors",
+        "type": "image"
+    },
+    {
+        "src": "/images/Diwali celebration.png",
+        "srcSibling": "/images/You ate all the sweets.png",
+        "caption": "Diwali celebration",
+        "captionSibling": "You ate all the sweets",
+        "type": "image"
+    },
+    {
+        "src": "/images/Hiking Trip.jpg",
+        "srcSibling": "/images/You complained the whole way up.png",
+        "caption": "Hiking trip",
+        "captionSibling": "You complained the whole way up",
+        "type": "image"
+    },
+    {
+        "src": "/images/Candid Laugh.png",
+        "srcSibling": "/images/Caught in 4K.png",
+        "caption": "Candid laugh",
+        "captionSibling": "Caught in 4K",
+        "type": "image"
+    },
+    {
+        "src": "/images/Throwback!.png",
+        "srcSibling": "/images/Why did we let you wear that.png",
+        "caption": "Throwback!",
+        "captionSibling": "Why did we let you wear that?",
+        "type": "image"
+    }
+]

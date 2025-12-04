@@ -1,0 +1,52 @@
+{
+    "hero": {
+        "normal": {
+            "headline": "Happy 20th Birthday, Niyati!",
+            "subtext": "A little website, just for you.",
+            "cta": "View Memories"
+        },
+        "sibling": {
+            "headline": "Congrats on surviving 20 years… somehow.",
+            "subtext": "Here's a whole website because someone demanded attention again.",
+            "cta": "Enter the Chaos"
+        }
+    },
+    "intro": {
+        "normal": {
+            "title": "To My Dearest Sister",
+            "text": "Niyati — you light up every room with your laughter. This little corner of the web is for all the wonderful moments we've shared. Watching you grow into the amazing person you are today has been the greatest gift. Here's to 20 years of joy, and many more to come."
+        },
+        "sibling": {
+            "title": "To My Dearest (Annoying) Sister",
+            "text": "Niyati — you light up every room... mostly because you never turn off the lights. This website is proof that I'm the favorite sibling because I actually put effort into this. Watching you grow has been... entertaining. Here's to 20 years of you being you (unfortunately)."
+        }
+    },
+    "birthdayDate": "2025-12-15T00:00:00",
+    "footer": {
+        "text": {
+            "normal": "Made with love by Anant",
+            "sibling": "Made by The Most Handsome Man, Anant"
+        },
+        "copyright": "© 2025"
+    },
+    "guestbook": {
+        "normal": {
+            "title": "Leave a Message",
+            "subtitle": "Write something sweet for Niyati to read."
+        },
+        "sibling": {
+            "title": "Roast Board",
+            "subtitle": "Type something funny. Make it hurt a little."
+        }
+    },
+    "surprise": {
+        "normal": {
+            "title": "A Special Surprise",
+            "button": "Reveal Surprise"
+        },
+        "sibling": {
+            "title": "The Truth Comes Out",
+            "button": "Expose Secrets"
+        }
+    }
+}
